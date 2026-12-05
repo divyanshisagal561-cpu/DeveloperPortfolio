@@ -1,0 +1,24 @@
+======================================
+         SYSTEM INFORMATION
+======================================
+
+Student Name: Divyanshi sagal
+Roll Number: 2601060134
+Date: Sat Dec  5 11:09:47 UTC 2026
+
+---------- CPU INFORMATION ----------
+CPU Model: 11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz
+CPU Cores: 4
+
+---------- MEMORY INFORMATION ----------
+Total RAM: 7.5Gi
+Used RAM: 507Mi
+
+---------- TOP 3 PROCESSES ----------
+    PID COMMAND         %CPU
+     94 systemd-udevd    0.0
+      1 systemd          0.0
+     48 systemd-journal  0.0
+
+======================================
+Report generated successfully.
